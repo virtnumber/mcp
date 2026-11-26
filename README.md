@@ -4,7 +4,7 @@
 
 Rent phone numbers and read the SMS they receive, straight from your AI agent.
 
-Virtnumber rents dedicated virtual phone numbers in more than 10 countries, one number to one customer (the current list comes from `get_pricing`). All numbers receive SMS. Two-way numbers in the US can also send. This server gives AI agents the same account through the [Model Context Protocol](https://modelcontextprotocol.io): your agent can check prices, rent a number, wait for the next SMS and read it.
+Virtnumber rents dedicated virtual phone numbers, one number to one customer. The countries on sale and their prices come from `get_pricing`. All numbers receive SMS. Two-way numbers in the US can also send. This server gives AI agents the same account through the [Model Context Protocol](https://modelcontextprotocol.io): your agent can check prices, rent a number, wait for the next SMS and read it.
 
 - Endpoint: `https://www.virtnumber.com/mcp` (Streamable HTTP, remote, nothing to install)
 - Sign-in: OAuth 2.1 with PKCE, discovered automatically. Dynamic client registration and client ID metadata documents are both supported.
