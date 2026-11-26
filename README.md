@@ -1,8 +1,10 @@
 # Virtnumber MCP server
 
+[![Virtnumber MCP connector](https://glama.ai/mcp/connectors/com.virtnumber/virtnumber/badges/score.svg)](https://glama.ai/mcp/connectors/com.virtnumber/virtnumber)
+
 Rent phone numbers and read the SMS they receive, straight from your AI agent.
 
-Virtnumber rents dedicated virtual phone numbers in 14 countries, one number to one customer. All numbers receive SMS. Two-way numbers in the US and Sweden can also send. This server gives AI agents the same account through the [Model Context Protocol](https://modelcontextprotocol.io): your agent can check prices, rent a number, wait for the next SMS and read it.
+Virtnumber rents dedicated virtual phone numbers in more than 10 countries, one number to one customer (the current list comes from `get_pricing`). All numbers receive SMS. Two-way numbers in the US can also send. This server gives AI agents the same account through the [Model Context Protocol](https://modelcontextprotocol.io): your agent can check prices, rent a number, wait for the next SMS and read it.
 
 - Endpoint: `https://www.virtnumber.com/mcp` (Streamable HTTP, remote, nothing to install)
 - Sign-in: OAuth 2.1 with PKCE, discovered automatically. Dynamic client registration and client ID metadata documents are both supported.
